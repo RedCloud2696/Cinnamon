@@ -1,6 +1,58 @@
 {
-  "updated": "2026-09-20T12:43:07.185Z",
+  "updated": "2026-12-22T15:56:49.012Z",
   "tree": [
+    {
+      "name": "概率论与数理统计",
+      "type": "folder",
+      "path": "概率论与数理统计",
+      "children": [
+        {
+          "name": "大数定律与中心极限定理_1222",
+          "type": "note",
+          "path": "概率论与数理统计",
+          "pdf": "notes/概率论与数理统计/大数定律与中心极限定理_1222.pdf",
+          "one": null,
+          "pptx": null,
+          "sldprt": null
+        },
+        {
+          "name": "多维随机变量及其分布_1222",
+          "type": "note",
+          "path": "概率论与数理统计",
+          "pdf": "notes/概率论与数理统计/多维随机变量及其分布_1222.pdf",
+          "one": null,
+          "pptx": null,
+          "sldprt": null
+        },
+        {
+          "name": "概率论基础与随机变量_1222",
+          "type": "note",
+          "path": "概率论与数理统计",
+          "pdf": "notes/概率论与数理统计/概率论基础与随机变量_1222.pdf",
+          "one": null,
+          "pptx": null,
+          "sldprt": null
+        },
+        {
+          "name": "随机变量的数字特征_1222",
+          "type": "note",
+          "path": "概率论与数理统计",
+          "pdf": "notes/概率论与数理统计/随机变量的数字特征_1222.pdf",
+          "one": null,
+          "pptx": null,
+          "sldprt": null
+        },
+        {
+          "name": "统计量与抽样分布_1222",
+          "type": "note",
+          "path": "概率论与数理统计",
+          "pdf": "notes/概率论与数理统计/统计量与抽样分布_1222.pdf",
+          "one": null,
+          "pptx": null,
+          "sldprt": null
+        }
+      ]
+    },
     {
       "name": "机械制图及CAD基础",
       "type": "folder",
@@ -283,6 +335,49 @@
               ]
             }
           ]
+        }
+      ]
+    },
+    {
+      "name": "理论力学(甲)",
+      "type": "folder",
+      "path": "理论力学(甲)",
+      "children": [
+        {
+          "name": "达朗贝尔原理_1222",
+          "type": "note",
+          "path": "理论力学(甲)",
+          "pdf": "notes/理论力学(甲)/达朗贝尔原理_1222.pdf",
+          "one": null,
+          "pptx": null,
+          "sldprt": null
+        },
+        {
+          "name": "动力学_1222",
+          "type": "note",
+          "path": "理论力学(甲)",
+          "pdf": "notes/理论力学(甲)/动力学_1222.pdf",
+          "one": null,
+          "pptx": null,
+          "sldprt": null
+        },
+        {
+          "name": "静力学_1222",
+          "type": "note",
+          "path": "理论力学(甲)",
+          "pdf": "notes/理论力学(甲)/静力学_1222.pdf",
+          "one": null,
+          "pptx": null,
+          "sldprt": null
+        },
+        {
+          "name": "运动学_1222",
+          "type": "note",
+          "path": "理论力学(甲)",
+          "pdf": "notes/理论力学(甲)/运动学_1222.pdf",
+          "one": null,
+          "pptx": null,
+          "sldprt": null
         }
       ]
     },
