@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T15:56:49.012Z",
+  "updated": "2026-12-23T08:32:47.708Z",
   "tree": [
     {
       "name": "概率论与数理统计",
@@ -59,6 +59,226 @@
       "path": "机械制图及CAD基础",
       "children": [
         {
+          "name": "备考和题目整理",
+          "type": "folder",
+          "path": "机械制图及CAD基础/备考和题目整理",
+          "children": [
+            {
+              "name": "尺寸标注",
+              "type": "folder",
+              "path": "机械制图及CAD基础/备考和题目整理/尺寸标注",
+              "children": [
+                {
+                  "name": "尺寸标注-笔记",
+                  "type": "note",
+                  "path": "机械制图及CAD基础/备考和题目整理/尺寸标注",
+                  "pdf": "notes/机械制图及CAD基础/备考和题目整理/尺寸标注/尺寸标注-笔记.pdf",
+                  "one": "notes/机械制图及CAD基础/备考和题目整理/尺寸标注/尺寸标注-笔记.one",
+                  "pptx": null,
+                  "sldprt": null
+                },
+                {
+                  "name": "题目整理（尺寸标注）",
+                  "type": "note",
+                  "path": "机械制图及CAD基础/备考和题目整理/尺寸标注",
+                  "pdf": "notes/机械制图及CAD基础/备考和题目整理/尺寸标注/题目整理（尺寸标注）.pdf",
+                  "one": "notes/机械制图及CAD基础/备考和题目整理/尺寸标注/题目整理（尺寸标注）.one",
+                  "pptx": null,
+                  "sldprt": null
+                }
+              ]
+            },
+            {
+              "name": "读零件图，补画视图",
+              "type": "folder",
+              "path": "机械制图及CAD基础/备考和题目整理/读零件图，补画视图",
+              "children": [
+                {
+                  "name": "读零件图，补画视图-笔记",
+                  "type": "note",
+                  "path": "机械制图及CAD基础/备考和题目整理/读零件图，补画视图",
+                  "pdf": "notes/机械制图及CAD基础/备考和题目整理/读零件图，补画视图/读零件图，补画视图-笔记.pdf",
+                  "one": "notes/机械制图及CAD基础/备考和题目整理/读零件图，补画视图/读零件图，补画视图-笔记.one",
+                  "pptx": null,
+                  "sldprt": null
+                }
+              ]
+            },
+            {
+              "name": "读装配图拆画零件图",
+              "type": "folder",
+              "path": "机械制图及CAD基础/备考和题目整理/读装配图拆画零件图",
+              "children": [
+                {
+                  "name": "读装配图拆画零件图-笔记",
+                  "type": "note",
+                  "path": "机械制图及CAD基础/备考和题目整理/读装配图拆画零件图",
+                  "pdf": "notes/机械制图及CAD基础/备考和题目整理/读装配图拆画零件图/读装配图拆画零件图-笔记.pdf",
+                  "one": "notes/机械制图及CAD基础/备考和题目整理/读装配图拆画零件图/读装配图拆画零件图-笔记.one",
+                  "pptx": null,
+                  "sldprt": null
+                }
+              ]
+            },
+            {
+              "name": "期末题型与个人期末回忆",
+              "type": "note",
+              "path": "机械制图及CAD基础/备考和题目整理",
+              "pdf": "notes/机械制图及CAD基础/备考和题目整理/期末题型与个人期末回忆.pdf",
+              "one": "notes/机械制图及CAD基础/备考和题目整理/期末题型与个人期末回忆.one",
+              "pptx": null,
+              "sldprt": null
+            },
+            {
+              "name": "样卷",
+              "type": "folder",
+              "path": "机械制图及CAD基础/备考和题目整理/样卷",
+              "children": [
+                {
+                  "name": "17-18 夏 机械制图及CAD（答案1）",
+                  "type": "note",
+                  "path": "机械制图及CAD基础/备考和题目整理/样卷",
+                  "pdf": "notes/机械制图及CAD基础/备考和题目整理/样卷/17-18 夏 机械制图及CAD（答案1）.pdf",
+                  "one": null,
+                  "pptx": null,
+                  "sldprt": null
+                },
+                {
+                  "name": "17-18 夏 机械制图及CAD（答案2）",
+                  "type": "note",
+                  "path": "机械制图及CAD基础/备考和题目整理/样卷",
+                  "pdf": "notes/机械制图及CAD基础/备考和题目整理/样卷/17-18 夏 机械制图及CAD（答案2）.pdf",
+                  "one": null,
+                  "pptx": null,
+                  "sldprt": null
+                },
+                {
+                  "name": "17-18 夏 机械制图及CAD（样卷）",
+                  "type": "note",
+                  "path": "机械制图及CAD基础/备考和题目整理/样卷",
+                  "pdf": "notes/机械制图及CAD基础/备考和题目整理/样卷/17-18 夏 机械制图及CAD（样卷）.pdf",
+                  "one": null,
+                  "pptx": null,
+                  "sldprt": null
+                }
+              ]
+            },
+            {
+              "name": "装配改错",
+              "type": "folder",
+              "path": "机械制图及CAD基础/备考和题目整理/装配改错",
+              "children": [
+                {
+                  "name": "题目整理（装配改错）",
+                  "type": "note",
+                  "path": "机械制图及CAD基础/备考和题目整理/装配改错",
+                  "pdf": "notes/机械制图及CAD基础/备考和题目整理/装配改错/题目整理（装配改错）.pdf",
+                  "one": "notes/机械制图及CAD基础/备考和题目整理/装配改错/题目整理（装配改错）.one",
+                  "pptx": null,
+                  "sldprt": null
+                },
+                {
+                  "name": "装配改错-笔记",
+                  "type": "note",
+                  "path": "机械制图及CAD基础/备考和题目整理/装配改错",
+                  "pdf": "notes/机械制图及CAD基础/备考和题目整理/装配改错/装配改错-笔记.pdf",
+                  "one": "notes/机械制图及CAD基础/备考和题目整理/装配改错/装配改错-笔记.one",
+                  "pptx": null,
+                  "sldprt": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "课堂PPT",
+          "type": "folder",
+          "path": "机械制图及CAD基础/课堂PPT",
+          "children": [
+            {
+              "name": "表面结构要求",
+              "type": "note",
+              "path": "机械制图及CAD基础/课堂PPT",
+              "pdf": "notes/机械制图及CAD基础/课堂PPT/表面结构要求.pdf",
+              "one": null,
+              "pptx": "notes/机械制图及CAD基础/课堂PPT/表面结构要求.pptx",
+              "sldprt": null
+            },
+            {
+              "name": "读微调机构装配图",
+              "type": "note",
+              "path": "机械制图及CAD基础/课堂PPT",
+              "pdf": "notes/机械制图及CAD基础/课堂PPT/读微调机构装配图.pdf",
+              "one": null,
+              "pptx": "notes/机械制图及CAD基础/课堂PPT/读微调机构装配图.pptx",
+              "sldprt": null
+            },
+            {
+              "name": "读装配图拆画零件图",
+              "type": "note",
+              "path": "机械制图及CAD基础/课堂PPT",
+              "pdf": "notes/机械制图及CAD基础/课堂PPT/读装配图拆画零件图.pdf",
+              "one": null,
+              "pptx": "notes/机械制图及CAD基础/课堂PPT/读装配图拆画零件图.pptx",
+              "sldprt": null
+            },
+            {
+              "name": "极限与配合、几何公差、读箱体零件图",
+              "type": "note",
+              "path": "机械制图及CAD基础/课堂PPT",
+              "pdf": "notes/机械制图及CAD基础/课堂PPT/极限与配合、几何公差、读箱体零件图.pdf",
+              "one": null,
+              "pptx": "notes/机械制图及CAD基础/课堂PPT/极限与配合、几何公差、读箱体零件图.pptx",
+              "sldprt": null
+            },
+            {
+              "name": "轴系装配结构设计",
+              "type": "note",
+              "path": "机械制图及CAD基础/课堂PPT",
+              "pdf": "notes/机械制图及CAD基础/课堂PPT/轴系装配结构设计.pdf",
+              "one": null,
+              "pptx": "notes/机械制图及CAD基础/课堂PPT/轴系装配结构设计.pptx",
+              "sldprt": null
+            },
+            {
+              "name": "装配结构的合理设计",
+              "type": "note",
+              "path": "机械制图及CAD基础/课堂PPT",
+              "pdf": "notes/机械制图及CAD基础/课堂PPT/装配结构的合理设计.pdf",
+              "one": null,
+              "pptx": "notes/机械制图及CAD基础/课堂PPT/装配结构的合理设计.pptx",
+              "sldprt": null
+            },
+            {
+              "name": "装配图的作用、内容与表达",
+              "type": "note",
+              "path": "机械制图及CAD基础/课堂PPT",
+              "pdf": "notes/机械制图及CAD基础/课堂PPT/装配图的作用、内容与表达.pdf",
+              "one": null,
+              "pptx": "notes/机械制图及CAD基础/课堂PPT/装配图的作用、内容与表达.pptx",
+              "sldprt": null
+            },
+            {
+              "name": "总复习第二讲",
+              "type": "note",
+              "path": "机械制图及CAD基础/课堂PPT",
+              "pdf": "notes/机械制图及CAD基础/课堂PPT/总复习第二讲.pdf",
+              "one": null,
+              "pptx": "notes/机械制图及CAD基础/课堂PPT/总复习第二讲.pptx",
+              "sldprt": null
+            },
+            {
+              "name": "总复习第一讲",
+              "type": "note",
+              "path": "机械制图及CAD基础/课堂PPT",
+              "pdf": "notes/机械制图及CAD基础/课堂PPT/总复习第一讲.pdf",
+              "one": null,
+              "pptx": "notes/机械制图及CAD基础/课堂PPT/总复习第一讲.pptx",
+              "sldprt": null
+            }
+          ]
+        },
+        {
           "name": "日常课程",
           "type": "folder",
           "path": "机械制图及CAD基础/日常课程",
@@ -111,226 +331,6 @@
                   "pdf": "notes/机械制图及CAD基础/日常课程/读装配图拆画零件图.pdf",
                   "one": null,
                   "pptx": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "课堂PPT",
-          "type": "folder",
-          "path": "机械制图及CAD基础/课堂PPT",
-          "children": [
-            {
-              "name": "表面结构要求",
-              "type": "note",
-              "path": "机械制图及CAD基础/课堂PPT",
-              "pdf": "notes/机械制图及CAD基础/课堂PPT/表面结构要求.pdf",
-              "one": null,
-              "pptx": "notes/机械制图及CAD基础/课堂PPT/表面结构要求.pptx",
-              "sldprt": null
-            },
-            {
-              "name": "极限与配合、几何公差、读箱体零件图",
-              "type": "note",
-              "path": "机械制图及CAD基础/课堂PPT",
-              "pdf": "notes/机械制图及CAD基础/课堂PPT/极限与配合、几何公差、读箱体零件图.pdf",
-              "one": null,
-              "pptx": "notes/机械制图及CAD基础/课堂PPT/极限与配合、几何公差、读箱体零件图.pptx",
-              "sldprt": null
-            },
-            {
-              "name": "装配图的作用、内容与表达",
-              "type": "note",
-              "path": "机械制图及CAD基础/课堂PPT",
-              "pdf": "notes/机械制图及CAD基础/课堂PPT/装配图的作用、内容与表达.pdf",
-              "one": null,
-              "pptx": "notes/机械制图及CAD基础/课堂PPT/装配图的作用、内容与表达.pptx",
-              "sldprt": null
-            },
-            {
-              "name": "装配结构的合理设计",
-              "type": "note",
-              "path": "机械制图及CAD基础/课堂PPT",
-              "pdf": "notes/机械制图及CAD基础/课堂PPT/装配结构的合理设计.pdf",
-              "one": null,
-              "pptx": "notes/机械制图及CAD基础/课堂PPT/装配结构的合理设计.pptx",
-              "sldprt": null
-            },
-            {
-              "name": "轴系装配结构设计",
-              "type": "note",
-              "path": "机械制图及CAD基础/课堂PPT",
-              "pdf": "notes/机械制图及CAD基础/课堂PPT/轴系装配结构设计.pdf",
-              "one": null,
-              "pptx": "notes/机械制图及CAD基础/课堂PPT/轴系装配结构设计.pptx",
-              "sldprt": null
-            },
-            {
-              "name": "读装配图拆画零件图",
-              "type": "note",
-              "path": "机械制图及CAD基础/课堂PPT",
-              "pdf": "notes/机械制图及CAD基础/课堂PPT/读装配图拆画零件图.pdf",
-              "one": null,
-              "pptx": "notes/机械制图及CAD基础/课堂PPT/读装配图拆画零件图.pptx",
-              "sldprt": null
-            },
-            {
-              "name": "读微调机构装配图",
-              "type": "note",
-              "path": "机械制图及CAD基础/课堂PPT",
-              "pdf": "notes/机械制图及CAD基础/课堂PPT/读微调机构装配图.pdf",
-              "one": null,
-              "pptx": "notes/机械制图及CAD基础/课堂PPT/读微调机构装配图.pptx",
-              "sldprt": null
-            },
-            {
-              "name": "总复习第一讲",
-              "type": "note",
-              "path": "机械制图及CAD基础/课堂PPT",
-              "pdf": "notes/机械制图及CAD基础/课堂PPT/总复习第一讲.pdf",
-              "one": null,
-              "pptx": "notes/机械制图及CAD基础/课堂PPT/总复习第一讲.pptx",
-              "sldprt": null
-            },
-            {
-              "name": "总复习第二讲",
-              "type": "note",
-              "path": "机械制图及CAD基础/课堂PPT",
-              "pdf": "notes/机械制图及CAD基础/课堂PPT/总复习第二讲.pdf",
-              "one": null,
-              "pptx": "notes/机械制图及CAD基础/课堂PPT/总复习第二讲.pptx",
-              "sldprt": null
-            }
-          ]
-        },
-        {
-          "name": "备考和题目整理",
-          "type": "folder",
-          "path": "机械制图及CAD基础/备考和题目整理",
-          "children": [
-            {
-              "name": "期末题型与个人期末回忆",
-              "type": "note",
-              "path": "机械制图及CAD基础/备考和题目整理",
-              "pdf": "notes/机械制图及CAD基础/备考和题目整理/期末题型与个人期末回忆.pdf",
-              "one": "notes/机械制图及CAD基础/备考和题目整理/期末题型与个人期末回忆.one",
-              "pptx": null,
-              "sldprt": null
-            },
-            {
-              "name": "尺寸标注",
-              "type": "folder",
-              "path": "机械制图及CAD基础/备考和题目整理/尺寸标注",
-              "children": [
-                {
-                  "name": "尺寸标注-笔记",
-                  "type": "note",
-                  "path": "机械制图及CAD基础/备考和题目整理/尺寸标注",
-                  "pdf": "notes/机械制图及CAD基础/备考和题目整理/尺寸标注/尺寸标注-笔记.pdf",
-                  "one": "notes/机械制图及CAD基础/备考和题目整理/尺寸标注/尺寸标注-笔记.one",
-                  "pptx": null,
-                  "sldprt": null
-                },
-                {
-                  "name": "题目整理（尺寸标注）",
-                  "type": "note",
-                  "path": "机械制图及CAD基础/备考和题目整理/尺寸标注",
-                  "pdf": "notes/机械制图及CAD基础/备考和题目整理/尺寸标注/题目整理（尺寸标注）.pdf",
-                  "one": "notes/机械制图及CAD基础/备考和题目整理/尺寸标注/题目整理（尺寸标注）.one",
-                  "pptx": null,
-                  "sldprt": null
-                }
-              ]
-            },
-            {
-              "name": "装配改错",
-              "type": "folder",
-              "path": "机械制图及CAD基础/备考和题目整理/装配改错",
-              "children": [
-                {
-                  "name": "装配改错-笔记",
-                  "type": "note",
-                  "path": "机械制图及CAD基础/备考和题目整理/装配改错",
-                  "pdf": "notes/机械制图及CAD基础/备考和题目整理/装配改错/装配改错-笔记.pdf",
-                  "one": "notes/机械制图及CAD基础/备考和题目整理/装配改错/装配改错-笔记.one",
-                  "pptx": null,
-                  "sldprt": null
-                },
-                {
-                  "name": "题目整理（装配改错）",
-                  "type": "note",
-                  "path": "机械制图及CAD基础/备考和题目整理/装配改错",
-                  "pdf": "notes/机械制图及CAD基础/备考和题目整理/装配改错/题目整理（装配改错）.pdf",
-                  "one": "notes/机械制图及CAD基础/备考和题目整理/装配改错/题目整理（装配改错）.one",
-                  "pptx": null,
-                  "sldprt": null
-                }
-              ]
-            },
-            {
-              "name": "读零件图，补画视图",
-              "type": "folder",
-              "path": "机械制图及CAD基础/备考和题目整理/读零件图，补画视图",
-              "children": [
-                {
-                  "name": "读零件图，补画视图-笔记",
-                  "type": "note",
-                  "path": "机械制图及CAD基础/备考和题目整理/读零件图，补画视图",
-                  "pdf": "notes/机械制图及CAD基础/备考和题目整理/读零件图，补画视图/读零件图，补画视图-笔记.pdf",
-                  "one": "notes/机械制图及CAD基础/备考和题目整理/读零件图，补画视图/读零件图，补画视图-笔记.one",
-                  "pptx": null,
-                  "sldprt": null
-                }
-              ]
-            },
-            {
-              "name": "读装配图拆画零件图",
-              "type": "folder",
-              "path": "机械制图及CAD基础/备考和题目整理/读装配图拆画零件图",
-              "children": [
-                {
-                  "name": "读装配图拆画零件图-笔记",
-                  "type": "note",
-                  "path": "机械制图及CAD基础/备考和题目整理/读装配图拆画零件图",
-                  "pdf": "notes/机械制图及CAD基础/备考和题目整理/读装配图拆画零件图/读装配图拆画零件图-笔记.pdf",
-                  "one": "notes/机械制图及CAD基础/备考和题目整理/读装配图拆画零件图/读装配图拆画零件图-笔记.one",
-                  "pptx": null,
-                  "sldprt": null
-                }
-              ]
-            },
-            {
-              "name": "样卷",
-              "type": "folder",
-              "path": "机械制图及CAD基础/备考和题目整理/样卷",
-              "children": [
-                {
-                  "name": "17-18 夏 机械制图及CAD（答案1）",
-                  "type": "note",
-                  "path": "机械制图及CAD基础/备考和题目整理/样卷",
-                  "pdf": "notes/机械制图及CAD基础/备考和题目整理/样卷/17-18 夏 机械制图及CAD（答案1）.pdf",
-                  "one": null,
-                  "pptx": null,
-                  "sldprt": null
-                },
-                {
-                  "name": "17-18 夏 机械制图及CAD（答案2）",
-                  "type": "note",
-                  "path": "机械制图及CAD基础/备考和题目整理/样卷",
-                  "pdf": "notes/机械制图及CAD基础/备考和题目整理/样卷/17-18 夏 机械制图及CAD（答案2）.pdf",
-                  "one": null,
-                  "pptx": null,
-                  "sldprt": null
-                },
-                {
-                  "name": "17-18 夏 机械制图及CAD（样卷）",
-                  "type": "note",
-                  "path": "机械制图及CAD基础/备考和题目整理/样卷",
-                  "pdf": "notes/机械制图及CAD基础/备考和题目整理/样卷/17-18 夏 机械制图及CAD（样卷）.pdf",
-                  "one": null,
-                  "pptx": null,
-                  "sldprt": null
                 }
               ]
             }
@@ -398,142 +398,129 @@
               "pdf": null,
               "one": "notes/普通化学实验（乙）/讲义/汇总.one",
               "pptx": null,
-              "sldprt": null
-            },
-            {
-              "name": "定量分析注意事项",
-              "type": "note",
-              "path": "普通化学实验（乙）/讲义",
-              "pdf": "notes/普通化学实验（乙）/讲义/定量分析注意事项.pdf",
-              "one": null,
-              "pptx": null,
-              "sldprt": null
-            },
-            {
-              "name": "解热镇痛药阿司匹林的制备和提纯",
-              "type": "note",
-              "path": "普通化学实验（乙）/讲义",
-              "pdf": "notes/普通化学实验（乙）/讲义/解热镇痛药阿司匹林的制备和提纯.pdf",
-              "one": null,
-              "pptx": null,
-              "sldprt": null
-            },
-            {
-              "name": "量气法测定摩尔气体常数",
-              "type": "note",
-              "path": "普通化学实验（乙）/讲义",
-              "pdf": "notes/普通化学实验（乙）/讲义/量气法测定摩尔气体常数.pdf",
-              "one": null,
-              "pptx": null,
-              "sldprt": null
-            },
-            {
-              "name": "三草酸合铁(III)酸钾的制备及蓝晒法实验",
-              "type": "note",
-              "path": "普通化学实验（乙）/讲义",
-              "pdf": "notes/普通化学实验（乙）/讲义/三草酸合铁(III)酸钾的制备及蓝晒法实验.pdf",
-              "one": null,
-              "pptx": null,
-              "sldprt": null
-            },
-            {
-              "name": "乙酸解离度及解离常数的测定（pH法）",
-              "type": "note",
-              "path": "普通化学实验（乙）/讲义",
-              "pdf": "notes/普通化学实验（乙）/讲义/乙酸解离度及解离常数的测定（pH法）.pdf",
-              "one": null,
-              "pptx": null,
-              "sldprt": null
-            },
-            {
-              "name": "酸碱溶液配制及酸碱互滴",
-              "type": "note",
-              "path": "普通化学实验（乙）/讲义",
-              "pdf": "notes/普通化学实验（乙）/讲义/酸碱溶液配制及酸碱互滴.pdf",
-              "one": null,
-              "pptx": null,
-              "sldprt": null
-            },
-            {
-              "name": "全透明工艺皂的制备",
-              "type": "note",
-              "path": "普通化学实验（乙）/讲义",
-              "pdf": "notes/普通化学实验（乙）/讲义/全透明工艺皂的制备.pdf",
-              "one": null,
-              "pptx": null,
-              "sldprt": null
-            },
-            {
-              "name": "电镀铜",
-              "type": "note",
-              "path": "普通化学实验（乙）/讲义",
-              "pdf": "notes/普通化学实验（乙）/讲义/电镀铜.pdf",
-              "one": null,
-              "pptx": null,
-              "sldprt": null
-            },
-            {
-              "name": "镇痛药百服宁、散利痛的薄层色谱分析",
-              "type": "note",
-              "path": "普通化学实验（乙）/讲义",
-              "pdf": "notes/普通化学实验（乙）/讲义/镇痛药百服宁、散利痛的薄层色谱分析.pdf",
-              "one": null,
-              "pptx": null,
-              "sldprt": null
-            },
-            {
-              "name": "阿司匹林的纯度分析（熔点及含量测定）",
-              "type": "note",
-              "path": "普通化学实验（乙）/讲义",
-              "pdf": "notes/普通化学实验（乙）/讲义/阿司匹林的纯度分析（熔点及含量测定）.pdf",
-              "one": null,
-              "pptx": null,
-              "sldprt": null
-            },
-            {
-              "name": "化学反应速率和活化能的测定（碘时钟）",
-              "type": "note",
-              "path": "普通化学实验（乙）/讲义",
-              "pdf": "notes/普通化学实验（乙）/讲义/化学反应速率和活化能的测定（碘时钟）.pdf",
-              "one": null,
-              "pptx": null,
-              "sldprt": null
-            },
-            {
-              "name": "电位分析法测定茶叶中氟含量",
-              "type": "note",
-              "path": "普通化学实验（乙）/讲义",
-              "pdf": "notes/普通化学实验（乙）/讲义/电位分析法测定茶叶中氟含量.pdf",
-              "one": null,
-              "pptx": null,
-              "sldprt": null
-            },
-            {
-              "name": "分光光度法测定乙酰水杨酸中的残留水杨酸",
-              "type": "note",
-              "path": "普通化学实验（乙）/讲义",
-              "pdf": "notes/普通化学实验（乙）/讲义/分光光度法测定乙酰水杨酸中的残留水杨酸.pdf",
-              "one": null,
-              "pptx": null,
-              "sldprt": null
-            },
-            {
-              "name": "果蔬中维生素C含量的测定",
-              "type": "note",
-              "path": "普通化学实验（乙）/讲义",
-              "pdf": "notes/普通化学实验（乙）/讲义/果蔬中维生素C含量的测定.pdf",
-              "one": null,
-              "pptx": null,
-              "sldprt": null
-            },
-            {
-              "name": "其他",
-              "type": "note",
-              "path": "普通化学实验（乙）/讲义",
-              "pdf": "notes/普通化学实验（乙）/讲义/其他.pdf",
-              "one": null,
-              "pptx": null,
-              "sldprt": null
+              "sldprt": null,
+              "children": [
+                {
+                  "name": "三草酸合铁(III)酸钾的制备及蓝晒法实验",
+                  "type": "note",
+                  "path": "普通化学实验（乙）/讲义",
+                  "pdf": "notes/普通化学实验（乙）/讲义/三草酸合铁(III)酸钾的制备及蓝晒法实验.pdf",
+                  "one": null,
+                  "pptx": null
+                },
+                {
+                  "name": "乙酸解离度及解离常数的测定（pH法）",
+                  "type": "note",
+                  "path": "普通化学实验（乙）/讲义",
+                  "pdf": "notes/普通化学实验（乙）/讲义/乙酸解离度及解离常数的测定（pH法）.pdf",
+                  "one": null,
+                  "pptx": null
+                },
+                {
+                  "name": "全透明工艺皂的制备",
+                  "type": "note",
+                  "path": "普通化学实验（乙）/讲义",
+                  "pdf": "notes/普通化学实验（乙）/讲义/全透明工艺皂的制备.pdf",
+                  "one": null,
+                  "pptx": null
+                },
+                {
+                  "name": "其他",
+                  "type": "note",
+                  "path": "普通化学实验（乙）/讲义",
+                  "pdf": "notes/普通化学实验（乙）/讲义/其他.pdf",
+                  "one": null,
+                  "pptx": null
+                },
+                {
+                  "name": "分光光度法测定乙酰水杨酸中的残留水杨酸",
+                  "type": "note",
+                  "path": "普通化学实验（乙）/讲义",
+                  "pdf": "notes/普通化学实验（乙）/讲义/分光光度法测定乙酰水杨酸中的残留水杨酸.pdf",
+                  "one": null,
+                  "pptx": null
+                },
+                {
+                  "name": "化学反应速率和活化能的测定（碘时钟）",
+                  "type": "note",
+                  "path": "普通化学实验（乙）/讲义",
+                  "pdf": "notes/普通化学实验（乙）/讲义/化学反应速率和活化能的测定（碘时钟）.pdf",
+                  "one": null,
+                  "pptx": null
+                },
+                {
+                  "name": "定量分析注意事项",
+                  "type": "note",
+                  "path": "普通化学实验（乙）/讲义",
+                  "pdf": "notes/普通化学实验（乙）/讲义/定量分析注意事项.pdf",
+                  "one": null,
+                  "pptx": null
+                },
+                {
+                  "name": "果蔬中维生素C含量的测定",
+                  "type": "note",
+                  "path": "普通化学实验（乙）/讲义",
+                  "pdf": "notes/普通化学实验（乙）/讲义/果蔬中维生素C含量的测定.pdf",
+                  "one": null,
+                  "pptx": null
+                },
+                {
+                  "name": "电位分析法测定茶叶中氟含量",
+                  "type": "note",
+                  "path": "普通化学实验（乙）/讲义",
+                  "pdf": "notes/普通化学实验（乙）/讲义/电位分析法测定茶叶中氟含量.pdf",
+                  "one": null,
+                  "pptx": null
+                },
+                {
+                  "name": "电镀铜",
+                  "type": "note",
+                  "path": "普通化学实验（乙）/讲义",
+                  "pdf": "notes/普通化学实验（乙）/讲义/电镀铜.pdf",
+                  "one": null,
+                  "pptx": null
+                },
+                {
+                  "name": "解热镇痛药阿司匹林的制备和提纯",
+                  "type": "note",
+                  "path": "普通化学实验（乙）/讲义",
+                  "pdf": "notes/普通化学实验（乙）/讲义/解热镇痛药阿司匹林的制备和提纯.pdf",
+                  "one": null,
+                  "pptx": null
+                },
+                {
+                  "name": "酸碱溶液配制及酸碱互滴",
+                  "type": "note",
+                  "path": "普通化学实验（乙）/讲义",
+                  "pdf": "notes/普通化学实验（乙）/讲义/酸碱溶液配制及酸碱互滴.pdf",
+                  "one": null,
+                  "pptx": null
+                },
+                {
+                  "name": "量气法测定摩尔气体常数",
+                  "type": "note",
+                  "path": "普通化学实验（乙）/讲义",
+                  "pdf": "notes/普通化学实验（乙）/讲义/量气法测定摩尔气体常数.pdf",
+                  "one": null,
+                  "pptx": null
+                },
+                {
+                  "name": "镇痛药百服宁、散利痛的薄层色谱分析",
+                  "type": "note",
+                  "path": "普通化学实验（乙）/讲义",
+                  "pdf": "notes/普通化学实验（乙）/讲义/镇痛药百服宁、散利痛的薄层色谱分析.pdf",
+                  "one": null,
+                  "pptx": null
+                },
+                {
+                  "name": "阿司匹林的纯度分析（熔点及含量测定）",
+                  "type": "note",
+                  "path": "普通化学实验（乙）/讲义",
+                  "pdf": "notes/普通化学实验（乙）/讲义/阿司匹林的纯度分析（熔点及含量测定）.pdf",
+                  "one": null,
+                  "pptx": null
+                }
+              ]
             }
           ]
         },
@@ -543,46 +530,10 @@
           "path": "普通化学实验（乙）/实验报告",
           "children": [
             {
-              "name": "量气法测定摩尔气体常数",
+              "name": "阿司匹林的纯度分析（熔点及含量测定）",
               "type": "note",
               "path": "普通化学实验（乙）/实验报告",
-              "pdf": "notes/普通化学实验（乙）/实验报告/量气法测定摩尔气体常数.pdf",
-              "one": null,
-              "pptx": null,
-              "sldprt": null
-            },
-            {
-              "name": "三草酸合铁(III)酸钾的制备及蓝晒法实验",
-              "type": "note",
-              "path": "普通化学实验（乙）/实验报告",
-              "pdf": "notes/普通化学实验（乙）/实验报告/三草酸合铁(III)酸钾的制备及蓝晒法实验.pdf",
-              "one": null,
-              "pptx": null,
-              "sldprt": null
-            },
-            {
-              "name": "乙酸解离度及解离常数的测定（pH法）",
-              "type": "note",
-              "path": "普通化学实验（乙）/实验报告",
-              "pdf": "notes/普通化学实验（乙）/实验报告/乙酸解离度及解离常数的测定（pH法）.pdf",
-              "one": null,
-              "pptx": null,
-              "sldprt": null
-            },
-            {
-              "name": "酸碱溶液配制及酸碱互滴",
-              "type": "note",
-              "path": "普通化学实验（乙）/实验报告",
-              "pdf": "notes/普通化学实验（乙）/实验报告/酸碱溶液配制及酸碱互滴.pdf",
-              "one": null,
-              "pptx": null,
-              "sldprt": null
-            },
-            {
-              "name": "全透明工艺皂的制备",
-              "type": "note",
-              "path": "普通化学实验（乙）/实验报告",
-              "pdf": "notes/普通化学实验（乙）/实验报告/全透明工艺皂的制备.pdf",
+              "pdf": "notes/普通化学实验（乙）/实验报告/阿司匹林的纯度分析（熔点及含量测定）.pdf",
               "one": null,
               "pptx": null,
               "sldprt": null
@@ -597,19 +548,10 @@
               "sldprt": null
             },
             {
-              "name": "镇痛药百服宁、散利痛的薄层色谱分析",
+              "name": "电位分析法测定茶叶中氟含量",
               "type": "note",
               "path": "普通化学实验（乙）/实验报告",
-              "pdf": "notes/普通化学实验（乙）/实验报告/镇痛药百服宁、散利痛的薄层色谱分析.pdf",
-              "one": null,
-              "pptx": null,
-              "sldprt": null
-            },
-            {
-              "name": "阿司匹林的纯度分析（熔点及含量测定）",
-              "type": "note",
-              "path": "普通化学实验（乙）/实验报告",
-              "pdf": "notes/普通化学实验（乙）/实验报告/阿司匹林的纯度分析（熔点及含量测定）.pdf",
+              "pdf": "notes/普通化学实验（乙）/实验报告/电位分析法测定茶叶中氟含量.pdf",
               "one": null,
               "pptx": null,
               "sldprt": null
@@ -624,10 +566,55 @@
               "sldprt": null
             },
             {
-              "name": "电位分析法测定茶叶中氟含量",
+              "name": "量气法测定摩尔气体常数",
               "type": "note",
               "path": "普通化学实验（乙）/实验报告",
-              "pdf": "notes/普通化学实验（乙）/实验报告/电位分析法测定茶叶中氟含量.pdf",
+              "pdf": "notes/普通化学实验（乙）/实验报告/量气法测定摩尔气体常数.pdf",
+              "one": null,
+              "pptx": null,
+              "sldprt": null
+            },
+            {
+              "name": "全透明工艺皂的制备",
+              "type": "note",
+              "path": "普通化学实验（乙）/实验报告",
+              "pdf": "notes/普通化学实验（乙）/实验报告/全透明工艺皂的制备.pdf",
+              "one": null,
+              "pptx": null,
+              "sldprt": null
+            },
+            {
+              "name": "三草酸合铁(III)酸钾的制备及蓝晒法实验",
+              "type": "note",
+              "path": "普通化学实验（乙）/实验报告",
+              "pdf": "notes/普通化学实验（乙）/实验报告/三草酸合铁(III)酸钾的制备及蓝晒法实验.pdf",
+              "one": null,
+              "pptx": null,
+              "sldprt": null
+            },
+            {
+              "name": "酸碱溶液配制及酸碱互滴",
+              "type": "note",
+              "path": "普通化学实验（乙）/实验报告",
+              "pdf": "notes/普通化学实验（乙）/实验报告/酸碱溶液配制及酸碱互滴.pdf",
+              "one": null,
+              "pptx": null,
+              "sldprt": null
+            },
+            {
+              "name": "乙酸解离度及解离常数的测定（pH法）",
+              "type": "note",
+              "path": "普通化学实验（乙）/实验报告",
+              "pdf": "notes/普通化学实验（乙）/实验报告/乙酸解离度及解离常数的测定（pH法）.pdf",
+              "one": null,
+              "pptx": null,
+              "sldprt": null
+            },
+            {
+              "name": "镇痛药百服宁、散利痛的薄层色谱分析",
+              "type": "note",
+              "path": "普通化学实验（乙）/实验报告",
+              "pdf": "notes/普通化学实验（乙）/实验报告/镇痛药百服宁、散利痛的薄层色谱分析.pdf",
               "one": null,
               "pptx": null,
               "sldprt": null
