@@ -5,60 +5,110 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>留言区 · 红云irch的肉桂卷</title>
   <link rel="icon" href="素材/索琳肉桂卷.png">
-  <link rel="stylesheet" href="style.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('cinnamon-theme');
+        if (t !== 'dark' && t !== 'light') t = 'light';
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css?v=4">
   <style>
-    .comments-page {
-      max-width: 760px;
-      margin: 0 auto;
-      padding: 40px 20px 64px;
-    }
-
-    /* 背景图 + 暖色柔光，和主页同一套观感 */
     body {
       min-height: 100vh;
+      overflow-y: auto;
       background:
-        linear-gradient(rgba(255, 251, 247, .18), rgba(255, 251, 247, .46)),
+        linear-gradient(rgba(250, 244, 244, .28), rgba(244, 194, 195, .26)),
         url('images/索琳.png') center / cover no-repeat fixed;
     }
 
-    /* 返回：胶囊按钮 */
-    .comments-page .back-link {
-      display: inline-flex;
+    [data-theme="dark"] body {
+      background:
+        linear-gradient(rgba(67, 69, 74, .68), rgba(53, 55, 60, .82)),
+        url('images/索琳.png') center / cover no-repeat fixed;
+    }
+
+    .comments-page {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+
+    /* 悬浮胶囊顶部条 */
+    .comments-topbar {
+      display: flex;
       align-items: center;
-      gap: 6px;
-      margin-bottom: 22px;
-      padding: 8px 16px;
-      font-size: .85rem;
-      color: var(--heading);
-      background: rgba(255, 251, 247, .82);
-      -webkit-backdrop-filter: blur(12px);
-      backdrop-filter: blur(12px);
+      justify-content: space-between;
+      gap: 12px;
+      padding: 6px 8px;
+      margin-bottom: 24px;
+      background: var(--pill-bg);
+      -webkit-backdrop-filter: blur(18px) saturate(160%);
+      backdrop-filter: blur(18px) saturate(160%);
       border: 1px solid var(--border-glass);
       border-radius: var(--r-full);
       box-shadow: var(--shadow-sm);
-      transition: color .25s var(--ease),
-                  transform .2s var(--ease),
-                  box-shadow .25s var(--ease);
+      -webkit-user-select: none;
+      user-select: none;
     }
 
-    .comments-page .back-link:hover {
-      color: var(--accent-700);
+    .comments-topbar .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 16px;
+      font-size: .85rem;
+      font-weight: 600;
+      color: var(--heading);
+      border-radius: var(--r-full);
+      transition: background-color var(--dur-2) var(--ease),
+                  transform var(--dur-2) var(--ease);
+    }
+
+    .comments-topbar .back-link:hover {
+      background: var(--nav-hover);
       transform: translateX(-2px);
-      box-shadow: var(--shadow-md);
+    }
+
+    .comments-theme-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      height: 34px;
+      padding: 0 14px;
+      font-size: .82rem;
+      font-weight: 600;
+      color: var(--dock-theme-text);
+      background: var(--dock-theme-bg);
+      border-radius: var(--r-full);
+      transition: background-color var(--dur-2) var(--ease), transform var(--dur-1) var(--ease);
+    }
+
+    .comments-theme-btn:hover {
+      background: var(--dock-theme-hover);
+      transform: translateY(-1px);
     }
 
     /* 说明卡片 */
     .comments-info {
       padding: 26px 30px;
-      margin-bottom: 30px;
-      font-size: .9rem;
+      margin-bottom: 24px;
+      font-size: .92rem;
       line-height: 1.85;
-      color: #6E5B5B;
+      color: var(--text);
       border-radius: var(--r-lg);
       border: 1px solid var(--border-glass);
       box-shadow: var(--shadow-md);
       background:
-        linear-gradient(rgba(255, 249, 247, .94), rgba(255, 244, 242, .94)),
+        linear-gradient(rgba(255, 250, 250, .90), rgba(246, 234, 235, .90)),
+        url('素材/索琳营帐.png') center / cover no-repeat;
+    }
+
+    [data-theme="dark"] .comments-info {
+      background:
+        linear-gradient(rgba(67, 69, 74, .90), rgba(53, 55, 60, .92)),
         url('素材/索琳营帐.png') center / cover no-repeat;
     }
 
@@ -68,23 +118,29 @@
     }
 
     .comments-info a {
-      color: var(--accent-800);
-      font-weight: 500;
+      color: var(--primary-600);
+      font-weight: 600;
       text-decoration: underline;
       text-decoration-thickness: 1px;
       text-underline-offset: 3px;
-      transition: color .25s var(--ease);
+      transition: color var(--dur-2) var(--ease);
     }
 
-    .comments-info a:hover { color: var(--accent-900); }
+    [data-theme="dark"] .comments-info a {
+      color: var(--coral-pink);
+    }
+
+    .comments-info a:hover {
+      color: var(--heading);
+    }
 
     /* giscus 容器 */
     .comments-page .giscus {
       padding: 1rem;
       overflow: hidden;
-      background: rgba(255, 251, 247, .90);
-      -webkit-backdrop-filter: blur(16px);
-      backdrop-filter: blur(16px);
+      background: var(--glass);
+      -webkit-backdrop-filter: blur(18px) saturate(150%);
+      backdrop-filter: blur(18px) saturate(150%);
       border: 1px solid var(--border-glass);
       border-radius: var(--r-lg);
       box-shadow: var(--shadow-md);
@@ -94,34 +150,43 @@
 <body>
 
   <div class="comments-page">
-    <a href="index.html" class="back-link">← 返回笔记</a>
-
-    <div class="comments-info">
-      <!-- 个人账户信息 —— 在这里自由修改 -->
-      <p>这里归 <strong>红云irch</strong> 所有。
-        <br><a href="https://www.cc98.org/topic/6553150" target="_blank">点击传送我的一路楼，欢迎来玩喵~</a>
-      </p>
-      <p>有关笔记内容的问题、勘误、建议，或者只是想打个招呼，都可以在下面留言。</p>
-<!-- 可以继续加邮箱、B站、其他链接等 -->
+    <div class="comments-topbar">
+      <a href="index.html" class="back-link">← 返回笔记</a>
+      <button type="button" class="comments-theme-btn" id="themeToggle">
+        <span id="themeIcon" aria-hidden="true"></span>
+        <span id="themeLabel">深色模式</span>
+      </button>
     </div>
 
-    <!-- giscus 留言区 -->
-    <script src="https://giscus.app/client.js"
-      data-repo="RedCloud2696/Cinnamon"
-      data-repo-id="R_kgDOTIYS7Q"
-      data-category="General"
-      data-category-id="DIC_kwDOTIYS7c4DAQEj"
-      data-mapping="pathname"
-      data-strict="0"
-      data-reactions-enabled="1"
-      data-emit-metadata="0"
-      data-input-position="bottom"
-      data-theme="preferred_color_scheme"
-      data-lang="zh-CN"
-      crossorigin="anonymous"
-      async>
-    </script>
+    <div class="comments-info" style="text-align:center; padding: 48px 30px;">
+      <p><strong>留言区已关闭</strong></p>
+      <p style="margin-top: 10px; color: var(--muted);">暂不开放评论，感谢来访喵~</p>
+      <p style="margin-top: 14px; font-size: .86rem;"><a href="index.html">← 返回笔记首页</a></p>
+    </div>
   </div>
 
+  <script>
+    (function () {
+      var btn = document.getElementById('themeToggle');
+      var icon = document.getElementById('themeIcon');
+      var label = document.getElementById('themeLabel');
+      var ICON_MOON = '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>';
+      var ICON_SUN  = '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l1.41 1.41"></path></svg>';
+
+      function apply(theme) {
+        document.documentElement.setAttribute('data-theme', theme);
+        try { localStorage.setItem('cinnamon-theme', theme); } catch (e) {}
+        icon.innerHTML = theme === 'dark' ? ICON_SUN : ICON_MOON;
+        label.textContent = theme === 'dark' ? '浅色模式' : '深色模式';
+      }
+
+      var cur = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+      apply(cur);
+      btn.addEventListener('click', function () {
+        var next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        apply(next);
+      });
+    })();
+  </script>
 </body>
 </html>

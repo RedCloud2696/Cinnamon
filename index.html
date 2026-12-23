@@ -5,14 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>欢迎来到红云irch的肉桂卷~</title>
   <link rel="icon" href="素材/索琳肉桂卷.png">
-  <link rel="stylesheet" href="style.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('cinnamon-theme');
+        if (t !== 'dark' && t !== 'light') t = 'light';
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css?v=5">
 </head>
 <body class="app">
 
-  <!-- ==================== 移动端顶栏 ==================== -->
-  <div class="topbar">
-    <button class="hamburger" id="menuBtn" title="菜单">☰</button>
-    <span class="brand-sm">红云irch的肉桂卷</span>
+  <!-- ==================== 全局弥散光斑背景 ==================== -->
+  <div class="page-bg" aria-hidden="true">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
   </div>
 
   <!-- ==================== 遮罩（移动端） ==================== -->
@@ -20,60 +30,106 @@
 
   <div class="notes-layout">
 
-    <!-- ==================== 侧边栏 ==================== -->
-    <nav class="sidebar" id="sidebar">
-      <div class="sidebar-header">
-        <div class="brand-sm">红云irch的肉桂卷</div>
-      </div>
+    <!-- ==================== 无框融景式侧边栏 ==================== -->
+    <aside class="sidebar" id="sidebar" aria-label="笔记导航">
+      <div class="sidebar-inner">
 
-      <!-- 搜索框 -->
-      <div class="search-wrap">
-        <input
-          type="text"
-          id="searchInput"
-          placeholder="搜索笔记 / 科目…"
-          autocomplete="off"
-        >
-      </div>
+        <div class="sidebar-header">
+          <div class="brand-sm" id="brandHome" title="回到欢迎页">
+            <span class="brand-bar" aria-hidden="true"></span>
+            <span class="brand-text">红云irch的肉桂卷</span>
+          </div>
+        </div>
 
-      <!-- 序言入口 -->
-      <div class="preface-nav" id="prefaceNav">
-        <img class="preface-nav-icon" src="素材/索琳肉桂卷.png" alt=""> 序言
-      </div>
-      <!-- 树形导航 -->
-      <div class="tree" id="tree">
-        <div class="tree-empty">加载中…</div>
-      </div>
+        <!-- 胶囊搜索框 -->
+        <div class="search-wrap">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="m20 20-3.5-3.5"></path>
+          </svg>
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="搜索笔记 / 科目… (Ctrl+K)"
+            autocomplete="off"
+          >
+        </div>
 
-      <!-- 索琳跳舞 GIF（小猫哈气时出现） -->
-      <div class="sidebar-gif" id="sidebarGif" style="display:none">
-        <img src="素材/索琳跳舞.gif" alt="索琳跳舞">
+        <!-- 序言入口（NapCat 菜单项风格） -->
+        <div class="nav-scroll" id="navScroll">
+          <button type="button" class="nav-item preface-nav" id="prefaceNav">
+            <img class="preface-nav-icon" src="素材/索琳肉桂卷.png" alt="">
+            <span class="label">序言</span>
+            <span class="nav-dot" aria-hidden="true"></span>
+          </button>
+
+          <div class="nav-section-label">笔记目录</div>
+
+          <!-- 树形手风琴导航 -->
+          <div class="tree" id="tree">
+            <div class="tree-empty">加载中…</div>
+          </div>
+        </div>
+
+        <!-- 底部操作坞 -->
+        <div class="sidebar-footer">
+          <!-- 索琳跳舞 GIF（小猫哈气时出现） -->
+          <div class="sidebar-gif" id="sidebarGif" style="display:none">
+            <img src="素材/索琳跳舞.gif" alt="索琳跳舞">
+          </div>
+
+          <!-- 返回顶部 -->
+          <button type="button" class="back-to-top" id="backToTop" title="回到顶部">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m18 15-6-6-6 6"></path>
+            </svg>
+            回到顶部
+          </button>
+
+          <!-- 主题切换 -->
+          <button type="button" class="dock-btn dock-btn-theme" id="themeToggle" title="切换浅色 / 深色主题">
+            <span class="dock-icon" id="themeIcon" aria-hidden="true"></span>
+            <span id="themeLabel">深色模式</span>
+          </button>
+        </div>
+
       </div>
-
-      <!-- 返回顶部 -->
-      <div class="back-to-top" id="backToTop" title="回到顶部">▴</div>
-
-      <!-- 留言区入口 -->
-      <a class="sidebar-comments" href="comments.html">
-        <img class="sidebar-comments-icon" src="素材/Rainbow_Cursor.png" alt=""> 留言区
-      </a>
-    </nav>
+    </aside>
 
     <!-- ==================== 内容区 ==================== -->
     <main class="content" id="contentArea">
 
-      <!-- 顶栏信息 -->
-      <div class="content-topbar" id="contentTopbar">
-        <span class="note-title" id="noteTitle">欢迎喵</span>
+      <!-- 悬浮磨砂胶囊顶栏 -->
+      <header class="content-topbar" id="contentTopbar">
+        <div class="topbar-left">
+          <button type="button" class="icon-btn menu-toggle" id="menuBtn" title="展开 / 收起侧边栏" aria-label="展开或收起侧边栏">
+            <svg class="icon-menu-open" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="3" y1="6" x2="15" y2="6"></line>
+              <line x1="3" y1="12" x2="11" y2="12"></line>
+              <line x1="3" y1="18" x2="15" y2="18"></line>
+              <polyline points="19 9 16 12 19 15"></polyline>
+            </svg>
+            <svg class="icon-menu-closed" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="4" y1="6" x2="20" y2="6"></line>
+              <line x1="4" y1="12" x2="20" y2="12"></line>
+              <line x1="4" y1="18" x2="20" y2="18"></line>
+            </svg>
+          </button>
+
+          <nav class="breadcrumbs" id="breadcrumbs" aria-label="当前位置">
+            <span class="note-title" id="noteTitle">欢迎喵</span>
+          </nav>
+        </div>
+
         <div class="actions">
           <a class="btn btn-download" id="btnDownload" style="display:none"
              href="#" download>推荐下载 OneNote 原件</a>
-          <a class="btn btn-download" id="btnPptx" style="display:none"
+          <a class="btn btn-download btn-secondary" id="btnPptx" style="display:none"
              href="#" download>下载 .pptx</a>
-          <a class="btn btn-download" id="btnSldprt" style="display:none"
+          <a class="btn btn-download btn-secondary" id="btnSldprt" style="display:none"
              href="#" download>下载模型</a>
         </div>
-      </div>
+      </header>
 
       <!-- 主页 / PDF 预览区 -->
       <div class="pdf-viewer" id="pdfViewer">
@@ -111,14 +167,10 @@
               <p class="preface-quote">「在这众神之怒中，总有人要成为你的超级巨星。」——索琳</p>
             </div>
 
-
-
             <p class="welcome-counter">
               <span id="busuanzi_container_site_uv">被 <span id="busuanzi_value_site_uv"></span> 人浏览过</span>
             </p>
-
           </div>
-
         </div>
 
       </div>
@@ -126,7 +178,7 @@
     </main>
   </div>
 
-  <script src="app.js?v=2"></script>
+  <script src="app.js?v=5"></script>
   <script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
 </body>
 </html>
