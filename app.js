@@ -22,11 +22,13 @@
   const brandHome   = document.getElementById('brandHome')
   const sidebarGif  = document.getElementById('sidebarGif')
   const backToTop   = document.getElementById('backToTop')
-  const themeToggle = document.getElementById('themeToggle')
-  const themeIcon   = document.getElementById('themeIcon')
-  const themeLabel  = document.getElementById('themeLabel')
-
-  const STORAGE_THEME   = 'cinnamon-theme'
+  const welcome = document.getElementById('welcomeArea')
+  const reading = document.getElementById('reading')
+  const panel = document.getElementById('preface')
+  const opener = document.getElementById('openPreface')
+  const closer = document.getElementById('closePreface')
+  const keys = document.querySelector('.search-wrap kbd')
+  if (/Mac|iPhone|iPad/.test(navigator.platform)) keys.textContent = '⌘ K'
   const STORAGE_SIDEBAR = 'cinnamon-sidebar-open'
 
   // --- 状态 ---
@@ -38,37 +40,6 @@
   let prefaceVisible = false
   let meowCount     = 1
   let meowDone      = false
-
-  // --- SVG 图标 ---
-  const ICON_MOON = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>'
-  const ICON_SUN  = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>'
-
-  // --- 主题管理（浅色：茶玫瑰×乌木 / 深色：珊瑚粉×深灰） ---
-  function getTheme () {
-    return document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light'
-  }
-
-  function applyTheme (theme) {
-    document.documentElement.setAttribute('data-theme', theme)
-    try { localStorage.setItem(STORAGE_THEME, theme) } catch (e) {}
-    if (themeIcon && themeLabel) {
-      if (theme === 'dark') {
-        themeIcon.innerHTML = ICON_SUN
-        themeLabel.textContent = '浅色模式'
-      } else {
-        themeIcon.innerHTML = ICON_MOON
-        themeLabel.textContent = '深色模式'
-      }
-    }
-  }
-
-  applyTheme(getTheme())
-
-  if (themeToggle) {
-    themeToggle.addEventListener('click', () => {
-      applyTheme(getTheme() === 'dark' ? 'light' : 'dark')
-    })
-  }
 
   // --- 书籍图标库（一级科目文件夹） ---
   const BOOK_ICONS = [
@@ -298,8 +269,10 @@
       kidsPanel = document.createElement('div')
       kidsPanel.className = 'tree-children'
       const nextAncestors = [...ancestors, node.name]
+      // 科目或别名命中时，保留其整棵子树。
+      const childQuery = matchesSearch(node.name, query) ? '' : query
       node.children.forEach(child => {
-        const childEl = renderNode(child, depth + 1, query, nextAncestors)
+        const childEl = renderNode(child, depth + 1, childQuery, nextAncestors)
         if (childEl) kidsPanel.appendChild(childEl)
       })
       if (isExpanded) {
@@ -415,46 +388,8 @@
     cur.id = 'noteTitle'
     cur.textContent = currentName
     breadcrumbs.appendChild(cur)
+    breadcrumbs.insertAdjacentHTML('beforeend', '<svg class="tail-star" aria-hidden="true"><use href="#spark"/></svg>')
   }
-
-  // --- 欢迎区 HTML ---
-  const WELCOME_HTML = `
-    <div class="welcome-placeholder" id="welcomeArea">
-      <div class="welcome-inner">
-        <div class="welcome-brand">
-          欢迎来到红云irch的肉桂卷~
-        </div>
-        <div class="welcome-divider"></div>
-        <div class="welcome-preface">
-          <p><strong>温馨提示：</strong>Cinnamon 支持以下两种笔记格式，请按需选择</p>
-
-          <p class="format-compare">
-            <span class="format-tag pdf">.pdf</span>
-            支持<strong>在线预览</strong>，但由 .one 导出，清晰度和排版略逊于原文件
-          </p>
-          <p class="format-compare">
-            <span class="format-tag one">.one</span>
-            需要 <strong>OneNote</strong> 打开，不支持在线预览，但<strong>更清晰、可自由编辑删改</strong>
-          </p>
-
-          <p>请读者自行取舍喵~</p>
-
-          <p>仓库名字灵感来自 <span class="inline-accent">「索琳肉桂卷」</span>——索琳肉桂卷（Cinnamon Rollyn）是 Terraria 众神之怒 MOD 中的一种食物，食用后，会给予玩家饱如巨星增益，可看作酒足饭饱增益的更强版本。</p>
-
-          <p>做笔记分享的初衷很简单：督促自己抓紧复习，给散漫的日子挂一个无形的 ddl。没人催你，但你知道这里还有东西没整理完。</p>
-
-          <p>我把笔记放在这里，是想给后来的同学铺一段不那么崎岖的路，也给自己挂一个温柔的催促：该复习了。更是对匆忙的大学生活的一个记录——日子过得太快，有些东西不趁热记下来，转眼就忘了。</p>
-
-          <p>帮你期末补天的，也许是我的一份笔记，也许是其他前辈的资料——但说到底，是那个认真坐下来复习的你自己。</p>
-
-          <p class="preface-quote">「在这众神之怒中，总有人要成为你的超级巨星。」——索琳</p>
-        </div>
-
-        <p class="welcome-counter">
-          <span id="busuanzi_container_site_uv">被 <span id="busuanzi_value_site_uv"></span> 人浏览过</span>
-        </p>
-      </div>
-    </div>`
 
   // --- 恢复欢迎区 ---
   function resetToWelcome () {
@@ -466,9 +401,11 @@
     if (btnPptx) btnPptx.style.display = 'none'
     if (btnSldprt) btnSldprt.style.display = 'none'
     if (sidebarGif) sidebarGif.style.display = 'none'
-    pdfViewer.innerHTML = WELCOME_HTML
+    reading.replaceChildren()
+    reading.hidden = true
+    welcome.hidden = false
+    pdfViewer.classList.remove('has-pdf')
     setPrefaceVisible(false)
-    updateActiveStates()
   }
 
   function togglePreface () {
@@ -477,18 +414,30 @@
 
   function setPrefaceVisible (show) {
     prefaceVisible = show
-    const area = document.getElementById('welcomeArea')
-    if (area) {
-      const panel = area.querySelector('.welcome-inner')
-      if (panel) panel.style.display = show ? '' : 'none'
-    }
+    welcome.querySelector('.frontispiece').classList.toggle('in-preface', show)
+    panel.hidden = !show
+    if (show) panel.scrollTop = 0
+    prefaceNav.setAttribute('aria-expanded', String(show))
     updateActiveStates()
   }
+
+  opener.addEventListener('click', () => {
+    setPrefaceVisible(true)
+    closer.focus({ preventScroll: true })
+  })
+  closer.addEventListener('click', () => {
+    setPrefaceVisible(false)
+    opener.focus({ preventScroll: true })
+  })
 
   // --- 选中笔记 ---
   function selectNote (node, ancestors) {
     activePath = getNodeActiveKey(node)
     prefaceVisible = false
+    prefaceNav.setAttribute('aria-expanded', 'false')
+    welcome.hidden = true
+    reading.hidden = false
+    pdfViewer.classList.toggle('has-pdf', !!node.pdf)
     renderBreadcrumbs(ancestors || [], node.name)
 
     if (node.one) {
@@ -515,11 +464,16 @@
       btnSldprt.style.display = 'none'
     }
 
+    // 小屏先展示当前笔记，向左滚动可查看完整路径。
+    if (isMobile()) breadcrumbs.scrollLeft = breadcrumbs.scrollWidth
     if (node.pdf) {
-      pdfViewer.innerHTML = `<iframe src="${node.pdf}#toolbar=1&navpanes=0"
-        title="${node.name}" allowfullscreen></iframe>`
+      const frame = document.createElement('iframe')
+      frame.src = node.pdf + '#toolbar=1&navpanes=0'
+      frame.title = node.name
+      frame.allowFullscreen = true
+      reading.replaceChildren(frame)
     } else {
-      pdfViewer.innerHTML = `
+      reading.innerHTML = `
         <div class="welcome-placeholder">
           <p>该笔记没有 PDF 文件<br><small style="opacity:.7;">请使用右上角按钮下载原件</small></p>
         </div>`
@@ -595,7 +549,7 @@
       backToTop.classList.toggle('visible', navScrollEl.scrollTop > 180)
     })
     backToTop.addEventListener('click', () => {
-      navScrollEl.scrollTo({ top: 0, behavior: 'smooth' })
+      navScrollEl.scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })
     })
   }
 
@@ -620,9 +574,11 @@
     const container = document.createElement('div')
     container.style.cssText = 'position:fixed;inset:0;pointer-events:none;z-index:9998;overflow:hidden;'
 
-    for (let i = 0; i < COUNT; i++) {
-      const roll = document.createElement('img')
-      roll.src = ICON
+    for (let i = 0; i < COUNT + 3; i++) {
+      const roll = document.createElement('span')
+      roll.innerHTML = i < COUNT
+        ? `<img src="${ICON}" alt="">`
+        : '<svg class="rain-star" aria-hidden="true"><use href="#spark"/></svg>'
       const size = 18 + Math.random() * 24
       const left = Math.random() * 100
       const delay = Math.random() * 1.5
@@ -654,11 +610,11 @@
     if (activePath || meowDone) return
     const titleEl = document.getElementById('noteTitle')
     if (!titleEl) return
-    if (meowCount < 30) {
+    if (meowCount < 10) {
       meowCount++
       titleEl.textContent = '欢迎' + '喵'.repeat(meowCount)
     } else {
-      titleEl.textContent = '小猫哈气！'
+      titleEl.textContent = 'Ciallo～(∠・ω )⌒☆'
       meowDone = true
       if (sidebarGif) sidebarGif.style.display = ''
       cinnamonRain()

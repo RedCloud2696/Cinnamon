@@ -14,20 +14,24 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="style.css?v=4">
+  <link rel="stylesheet" href="style.css?v=6">
   <style>
+    :root { --cover: url('images/索琳.png'); }
+    @supports (background: image-set(url('a') type('image/webp'))) {
+      :root { --cover: image-set(url('images/索琳.webp') type('image/webp'), url('images/索琳.png') type('image/png')); }
+    }
     body {
       min-height: 100vh;
       overflow-y: auto;
       background:
         linear-gradient(rgba(250, 244, 244, .28), rgba(244, 194, 195, .26)),
-        url('images/索琳.png') center / cover no-repeat fixed;
+        var(--cover) center / cover no-repeat fixed;
     }
 
     [data-theme="dark"] body {
       background:
         linear-gradient(rgba(67, 69, 74, .68), rgba(53, 55, 60, .82)),
-        url('images/索琳.png') center / cover no-repeat fixed;
+        var(--cover) center / cover no-repeat fixed;
     }
 
     .comments-page {
@@ -165,28 +169,6 @@
     </div>
   </div>
 
-  <script>
-    (function () {
-      var btn = document.getElementById('themeToggle');
-      var icon = document.getElementById('themeIcon');
-      var label = document.getElementById('themeLabel');
-      var ICON_MOON = '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>';
-      var ICON_SUN  = '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l1.41 1.41"></path></svg>';
-
-      function apply(theme) {
-        document.documentElement.setAttribute('data-theme', theme);
-        try { localStorage.setItem('cinnamon-theme', theme); } catch (e) {}
-        icon.innerHTML = theme === 'dark' ? ICON_SUN : ICON_MOON;
-        label.textContent = theme === 'dark' ? '浅色模式' : '深色模式';
-      }
-
-      var cur = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
-      apply(cur);
-      btn.addEventListener('click', function () {
-        var next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-        apply(next);
-      });
-    })();
-  </script>
+  <script src="theme.js?v=6"></script>
 </body>
 </html>

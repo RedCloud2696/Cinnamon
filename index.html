@@ -14,7 +14,9 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="style.css?v=5">
+  <link rel="stylesheet" href="style.css?v=9">
+  <link rel="stylesheet" media="print" onload="this.media='all'"
+        href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-screen-web@1.530.0/lxgwwenkaiscreen/result.css">
 </head>
 <body class="app">
 
@@ -35,10 +37,10 @@
       <div class="sidebar-inner">
 
         <div class="sidebar-header">
-          <div class="brand-sm" id="brandHome" title="回到欢迎页">
+          <button type="button" class="brand-sm" id="brandHome" title="回到欢迎页">
             <span class="brand-bar" aria-hidden="true"></span>
             <span class="brand-text">红云irch的肉桂卷</span>
-          </div>
+          </button>
         </div>
 
         <!-- 胶囊搜索框 -->
@@ -50,14 +52,15 @@
           <input
             type="text"
             id="searchInput"
-            placeholder="搜索笔记 / 科目… (Ctrl+K)"
+            placeholder="搜索笔记 / 科目…" aria-label="搜索笔记或科目"
             autocomplete="off"
           >
+          <kbd aria-hidden="true">Ctrl K</kbd>
         </div>
 
         <!-- 序言入口（NapCat 菜单项风格） -->
         <div class="nav-scroll" id="navScroll">
-          <button type="button" class="nav-item preface-nav" id="prefaceNav">
+          <button type="button" class="nav-item preface-nav" id="prefaceNav" aria-controls="preface" aria-expanded="false" hidden>
             <img class="preface-nav-icon" src="素材/索琳肉桂卷.png" alt="">
             <span class="label">序言</span>
             <span class="nav-dot" aria-hidden="true"></span>
@@ -73,7 +76,7 @@
 
         <!-- 底部操作坞 -->
         <div class="sidebar-footer">
-          <!-- 索琳跳舞 GIF（小猫哈气时出现） -->
+          <!-- 连点「欢迎喵」10 次后出现 -->
           <div class="sidebar-gif" id="sidebarGif" style="display:none">
             <img src="素材/索琳跳舞.gif" alt="索琳跳舞">
           </div>
@@ -123,7 +126,7 @@
 
         <div class="actions">
           <a class="btn btn-download" id="btnDownload" style="display:none"
-             href="#" download>推荐下载 OneNote 原件</a>
+             href="#" download><span class="full-download">推荐下载 OneNote 原件</span><span class="short-download">下载 .one</span></a>
           <a class="btn btn-download btn-secondary" id="btnPptx" style="display:none"
              href="#" download>下载 .pptx</a>
           <a class="btn btn-download btn-secondary" id="btnSldprt" style="display:none"
@@ -136,22 +139,32 @@
 
         <!-- 默认欢迎区（未选中笔记时显示） -->
         <div class="welcome-placeholder" id="welcomeArea">
-          <div class="welcome-inner" style="display:none">
-            <div class="welcome-brand">
-              欢迎来到红云irch的肉桂卷~
+          <div class="frontispiece">
+            <picture class="art">
+              <source srcset="images/索琳.webp" type="image/webp">
+              <img src="images/索琳.png" alt="伏在桌上小憩的索琳" width="2559" height="1517" draggable="false">
+            </picture>
+            <div class="title-page">
+              <h1 class="welcome-brand">红云irch的肉桂卷</h1>
+              <button type="button" id="openPreface" class="btn btn-download" aria-controls="preface" hidden>序言</button>
+              <p class="welcome-counter">
+                <span id="busuanzi_container_site_uv">被 <span id="busuanzi_value_site_uv"></span> 人浏览过</span>
+              </p>
             </div>
-            <div class="welcome-divider"></div>
-
+          </div>
+          <section class="welcome-inner" id="preface" aria-label="序言" hidden>
+            <button type="button" id="closePreface" class="icon-btn" aria-label="收起序言">×</button>
+            <h2 class="welcome-brand">序言</h2>
             <div class="welcome-preface">
               <p><strong>温馨提示：</strong>Cinnamon 支持以下两种笔记格式，请按需选择</p>
 
               <p class="format-compare">
                 <span class="format-tag pdf">.pdf</span>
-                支持<strong>在线预览</strong>，但由 .one 导出，清晰度和排版略逊于原文件
+                <span>支持<strong>在线预览</strong>，但由 .one 导出，清晰度和排版略逊于原文件</span>
               </p>
               <p class="format-compare">
                 <span class="format-tag one">.one</span>
-                需要 <strong>OneNote</strong> 打开，不支持在线预览，但<strong>更清晰、可自由编辑删改</strong>
+                <span>需要 <strong>OneNote</strong> 打开，不支持在线预览，但<strong>更清晰、可自由编辑删改</strong></span>
               </p>
 
               <p>请读者自行取舍喵~</p>
@@ -166,19 +179,16 @@
 
               <p class="preface-quote">「在这众神之怒中，总有人要成为你的超级巨星。」——索琳</p>
             </div>
-
-            <p class="welcome-counter">
-              <span id="busuanzi_container_site_uv">被 <span id="busuanzi_value_site_uv"></span> 人浏览过</span>
-            </p>
-          </div>
+          </section>
         </div>
-
+        <div id="reading" hidden></div>
       </div>
 
     </main>
   </div>
 
-  <script src="app.js?v=5"></script>
+  <script src="theme.js?v=6"></script>
+  <script src="app.js?v=7"></script>
   <script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
 </body>
 </html>
