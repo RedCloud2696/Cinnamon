@@ -1068,8 +1068,8 @@ img { max-width: 100%; }
   display: block;
   width: 100%;
   height: auto;
-  --fade: radial-gradient(ellipse 50% 50%, #000 54%, transparent 100%),
-          linear-gradient(90deg, transparent 8%, #000 32%);
+  --fade: radial-gradient(ellipse 50% 50%, #000 48%, transparent 99%),
+          linear-gradient(90deg, transparent 12%, #000 36%);
   -webkit-mask-image: var(--fade);
   -webkit-mask-composite: source-in;
   mask-image: var(--fade);
@@ -1091,10 +1091,10 @@ img { max-width: 100%; }
   touch-action: manipulation;
   margin-inline: auto;
   max-width: 25em;
-  font-size: clamp(.9rem, 1.55cqi, 1.05rem);
-  line-height: 1.75;
+  font-size: 1.125rem;
+  line-height: 1.6;
   letter-spacing: .025em;
-  color: var(--muted);
+  color: var(--text);
   text-wrap: balance;
 }
 .welcome-quote:hover, .welcome-quote:focus-visible { color: var(--primary-700); }
@@ -1104,7 +1104,7 @@ img { max-width: 100%; }
   font-weight: 400;
 }
 .welcome-brand {
-  margin-bottom: 16px;
+  margin-bottom: 20px;
   font-size: clamp(1.65rem, 4.2cqi, 3rem);
   line-height: 1.35;
   color: var(--heading);
@@ -1127,11 +1127,11 @@ img { max-width: 100%; }
     flex: none;
   }
   .art img {
-    --fade: radial-gradient(ellipse 50% 50%, #000 65%, transparent);
+    --fade: radial-gradient(ellipse 50% 50%, #000 55%, transparent 99%);
   }
   .title-page { width: 100%; margin: 0; padding: 14px 0; }
   .title-page .welcome-brand { font-size: clamp(1.55rem, 8.2cqi, 2.2rem); margin-bottom: 8px; }
-  .title-page .welcome-counter { margin-top: 16px; }
+  .welcome-quote { font-size: 1rem; }
 }
 /* 短横屏给序言入口留出空间，避免插画把按钮推到首屏之外。 */
 @media (max-height: 540px) {
@@ -1140,7 +1140,6 @@ img { max-width: 100%; }
     .art { position: absolute; width: 68%; max-width: 78dvh; }
     .title-page { width: 45%; padding: 8px 0; margin: auto auto auto 0; }
     .title-page .welcome-brand { font-size: clamp(1.25rem, 4.3cqi, 2rem); margin-bottom: 6px; }
-    .title-page .welcome-counter { margin: 10px auto; }
     #openPreface { height: 36px; }
   }
 }
@@ -1262,19 +1261,22 @@ img { max-width: 100%; }
 }
 
 .welcome-counter {
-  margin-top: 24px;
-  font: .8rem/1.8 var(--font);
+  margin: 0;
+  font: 400 .9375rem/1.6 var(--literary);
+  font-variant-numeric: tabular-nums;
   color: var(--muted);
-  letter-spacing: .05em;
+  letter-spacing: .03em;
 }
-#busuanzi_container_site_uv {
-  display: inline-block;
-  padding: 2px 10px;
-  border: 1px solid var(--border-strong);
-  border-radius: 5px;
-}
-#busuanzi_value_site_uv { color: var(--heading); font-weight: 600; }
-.welcome-counter:has(#busuanzi_value_site_uv:empty) { visibility: hidden; }
+.welcome-counter:empty { display: none; }
+.welcome-counter span { margin-left: .3em; white-space: nowrap; }
+.welcome-counter .platinum { color: #636149; }
+.welcome-counter .gold { color: #806017; }
+.welcome-counter .silver { color: #506267; }
+.welcome-counter .copper { color: #994729; }
+[data-theme="dark"] .welcome-counter .platinum { color: #DCDCC6; }
+[data-theme="dark"] .welcome-counter .gold { color: #E0C95C; }
+[data-theme="dark"] .welcome-counter .silver { color: #B5C0C1; }
+[data-theme="dark"] .welcome-counter .copper { color: #F68A60; }
 
 /* ============================================================
    8. 移动端（抽屉式毛玻璃侧栏 + 模糊遮罩）

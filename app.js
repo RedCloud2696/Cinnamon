@@ -391,6 +391,36 @@
     breadcrumbs.insertAdjacentHTML('beforeend', '<svg class="tail-star" aria-hidden="true"><use href="#spark"/></svg>')
   }
 
+  // Vercount 异步写入访客数。只转换显示，每位访客折合 1 铜。
+  const uv = document.getElementById('busuanzi_value_site_uv')
+  const drop = document.getElementById('coinDrop')
+  const coins = [
+    [1000000, '铂金', 'platinum'], [10000, '金', 'gold'],
+    [100, '银', 'silver'], [1, '铜', 'copper']
+  ]
+  function renderDrop () {
+    const count = Number(uv.textContent.replace(/[,，\s]/g, ''))
+    drop.replaceChildren()
+    drop.removeAttribute('title')
+    if (!Number.isSafeInteger(count) || count <= 0) return
+    drop.title = '累计访客 ' + count.toLocaleString('zh-CN') + ' 人'
+    drop.append('掉落了')
+    let rest = count
+    for (const [unit, label, color] of coins) {
+      const amount = Math.floor(rest / unit)
+      rest %= unit
+      if (!amount) continue
+      const part = document.createElement('span')
+      part.className = color
+      part.textContent = amount + ' ' + label
+      if (drop.childElementCount) drop.append(' ')
+      drop.append(part)
+    }
+    drop.append('...')
+  }
+  new MutationObserver(renderDrop).observe(uv, { childList: true, characterData: true, subtree: true })
+  renderDrop()
+
   // 同一标签页内，点击、刷新、返回首页共用一副牌。
   const quote = document.getElementById('welcomeQuote')
   const quoteKey = 'cinnamon-quote-deck-v2'

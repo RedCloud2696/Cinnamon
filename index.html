@@ -14,7 +14,7 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="style.css?v=11">
+  <link rel="stylesheet" href="style.css?v=13">
   <link rel="stylesheet" media="print" onload="this.media='all'"
         href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-screen-web@1.530.0/lxgwwenkaiscreen/result.css">
 </head>
@@ -148,9 +148,8 @@
               <h1 class="welcome-brand">红云irch的肉桂卷</h1>
               <button type="button" class="welcome-quote" id="welcomeQuote" title="点击换一句" aria-live="polite"></button>
               <button type="button" id="openPreface" class="btn btn-download" aria-controls="preface" hidden>序言</button>
-              <p class="welcome-counter">
-                <span id="busuanzi_container_site_uv">被 <span id="busuanzi_value_site_uv"></span> 人浏览过</span>
-              </p>
+              <span id="busuanzi_container_site_uv" hidden><span id="busuanzi_value_site_uv"></span></span>
+              <p class="welcome-counter" id="coinDrop" aria-live="polite"></p>
             </div>
           </div>
           <section class="welcome-inner" id="preface" aria-label="序言" hidden>
@@ -189,7 +188,7 @@
   </div>
 
   <script src="theme.js?v=6"></script>
-  <script src="app.js?v=11"></script>
+  <script src="app.js?v=13"></script>
   <script defer src="https://events.vercount.one/js"></script>
 </body>
 </html>
