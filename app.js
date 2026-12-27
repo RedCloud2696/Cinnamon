@@ -391,19 +391,17 @@
     breadcrumbs.insertAdjacentHTML('beforeend', '<svg class="tail-star" aria-hidden="true"><use href="#spark"/></svg>')
   }
 
-  // Vercount 异步写入访客数。只转换显示，每位访客折合 1 铜。
-  const uv = document.getElementById('busuanzi_value_site_uv')
+  // Vercount 异步写入全站浏览量，每次浏览折合 1 铜。
+  const pv = document.getElementById('busuanzi_value_site_pv')
   const drop = document.getElementById('coinDrop')
   const coins = [
     [1000000, '铂金', 'platinum'], [10000, '金', 'gold'],
     [100, '银', 'silver'], [1, '铜', 'copper']
   ]
   function renderDrop () {
-    const count = Number(uv.textContent.replace(/[,，\s]/g, ''))
+    const count = Number(pv.textContent.replace(/[,，\s]/g, ''))
     drop.replaceChildren()
-    drop.removeAttribute('title')
     if (!Number.isSafeInteger(count) || count <= 0) return
-    drop.title = '累计访客 ' + count.toLocaleString('zh-CN') + ' 人'
     drop.append('掉落了')
     let rest = count
     for (const [unit, label, color] of coins) {
@@ -418,7 +416,7 @@
     }
     drop.append('...')
   }
-  new MutationObserver(renderDrop).observe(uv, { childList: true, characterData: true, subtree: true })
+  new MutationObserver(renderDrop).observe(pv, { childList: true, characterData: true, subtree: true })
   renderDrop()
 
   // 同一标签页内，点击、刷新、返回首页共用一副牌。
