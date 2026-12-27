@@ -448,14 +448,14 @@
 
   // 同一标签页内，点击、刷新、返回首页共用一副牌。
   const quote = document.getElementById('welcomeQuote')
-  const quoteKey = 'cinnamon-quote-deck-v2'
+  const quoteKey = 'cinnamon-quote-deck-v3'
   let quotes = []
   let deck = []
   let lastQuote = ''
 
   async function loadQuotes () {
     try {
-      const response = await fetch('quotes.json?v=2')
+      const response = await fetch('quotes.json?v=3')
       if (!response.ok) throw new Error(response.status)
       const lines = await response.json()
       if (!Array.isArray(lines)) throw new Error('文案库格式错误')
