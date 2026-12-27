@@ -1084,7 +1084,22 @@ img { max-width: 100%; }
   font-size: clamp(.84rem, 1.45cqi, 1rem);
   letter-spacing: .06em;
 }
-.welcome-brand, .welcome-preface {
+.welcome-quote {
+  display: block;
+  width: 100%;
+  min-height: 40px;
+  touch-action: manipulation;
+  margin-inline: auto;
+  max-width: 25em;
+  font-size: clamp(.9rem, 1.55cqi, 1.05rem);
+  line-height: 1.75;
+  letter-spacing: .025em;
+  color: var(--muted);
+  text-wrap: balance;
+}
+.welcome-quote:hover, .welcome-quote:focus-visible { color: var(--primary-700); }
+.welcome-quote:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+.welcome-brand, .welcome-preface, .welcome-quote {
   font-family: var(--literary);
   font-weight: 400;
 }

@@ -391,8 +391,59 @@
     breadcrumbs.insertAdjacentHTML('beforeend', '<svg class="tail-star" aria-hidden="true"><use href="#spark"/></svg>')
   }
 
+  // 同一标签页内，点击、刷新、返回首页共用一副牌。
+  const quote = document.getElementById('welcomeQuote')
+  const quoteKey = 'cinnamon-quote-deck-v2'
+  let quotes = []
+  let deck = []
+  let lastQuote = ''
+
+  async function loadQuotes () {
+    try {
+      const response = await fetch('quotes.json?v=2')
+      if (!response.ok) throw new Error(response.status)
+      const lines = await response.json()
+      if (!Array.isArray(lines)) throw new Error('文案库格式错误')
+      quotes = [...new Set(lines.filter(line => typeof line === 'string' && line.includes('{player}')))]
+      if (!quotes.length) throw new Error('文案库为空')
+    } catch (error) {
+      console.warn('首页文案加载失败', error)
+      quotes = ['{player}忘了保存。', '{player}高估了自己的短期记忆。']
+    }
+
+    try {
+      const state = JSON.parse(sessionStorage.getItem(quoteKey))
+      if (state && Array.isArray(state.deck)) {
+        deck = state.deck.filter(line => quotes.includes(line))
+        lastQuote = state.last
+      }
+    } catch (e) {}
+    showRandomQuote()
+  }
+
+  function showRandomQuote () {
+    if (!quotes.length) return
+    if (!deck.length) {
+      deck = quotes.slice()
+      for (let i = deck.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1))
+        ;[deck[i], deck[j]] = [deck[j], deck[i]]
+      }
+      // 避免上一轮末句紧接着再次出现。
+      if (deck.length > 1 && deck[deck.length - 1] === lastQuote) {
+        deck.unshift(deck.pop())
+      }
+    }
+    lastQuote = deck.pop()
+    quote.textContent = lastQuote.replace('{player}', '红云irch')
+    try {
+      sessionStorage.setItem(quoteKey, JSON.stringify({ deck, last: lastQuote }))
+    } catch (e) {}
+  }
+
   // --- 恢复欢迎区 ---
   function resetToWelcome () {
+    showRandomQuote()
     activePath = null
     meowCount  = 1
     meowDone   = false
@@ -646,6 +697,8 @@
     initTitle.addEventListener('click', handleMeowClick)
   }
 
+  quote.addEventListener('click', showRandomQuote)
+  loadQuotes()
   loadData()
 
 })()
