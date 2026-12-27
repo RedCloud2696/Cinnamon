@@ -391,15 +391,42 @@
     breadcrumbs.insertAdjacentHTML('beforeend', '<svg class="tail-star" aria-hidden="true"><use href="#spark"/></svg>')
   }
 
-  // Vercount 异步写入全站浏览量，每次浏览折合 1 铜。
+  // 首页由 Vercount 脚本统计，站内打开笔记时另报一次 PV。
   const pv = document.getElementById('busuanzi_value_site_pv')
   const drop = document.getElementById('coinDrop')
+  let lastViewedNote = null
+  let notePV = 0
+
+  async function recordNoteView (path) {
+    if (!path || path === lastViewedNote || !/^https?:$/.test(location.protocol)) return
+    lastViewedNote = path
+    try {
+      const response = await fetch('https://events.vercount.one/api/v2/log', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ url: new URL(path, document.baseURI).href, isNewUv: false }),
+        keepalive: true
+      })
+      if (!response.ok) return
+      const result = await response.json()
+      const total = Number(result.data?.site_pv ?? result.site_pv)
+      // 快速切换时响应可能乱序，旧值不能覆盖新值。
+      if (result.status !== 'error' && Number.isSafeInteger(total) && total > notePV) {
+        notePV = total
+        renderDrop()
+      }
+    } catch (e) {
+      // 网络不可用或统计被拦截时，继续正常阅读。
+    }
+  }
+
   const coins = [
     [1000000, '铂金', 'platinum'], [10000, '金', 'gold'],
     [100, '银', 'silver'], [1, '铜', 'copper']
   ]
   function renderDrop () {
-    const count = Number(pv.textContent.replace(/[,，\s]/g, ''))
+    const homePV = Number(pv.textContent.replace(/[,，\s]/g, ''))
+    const count = Math.max(notePV, Number.isSafeInteger(homePV) ? homePV : 0)
     drop.replaceChildren()
     if (!Number.isSafeInteger(count) || count <= 0) return
     drop.append('掉落了')
@@ -559,6 +586,7 @@
     }
 
     updateActiveStates()
+    recordNoteView(activePath)
   }
 
   // --- 搜索 ---
