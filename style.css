@@ -210,8 +210,6 @@
 *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 [hidden] { display: none !important; }
 body { font-variant-numeric: tabular-nums; }
-#themeIcon { display: inline-flex; }
-.tail-star { flex: none; width: 13px; height: 13px; color: var(--primary-600); }
 .rain-star { width: 70%; height: 70%; color: var(--primary); }
 
 .switching *, .switching *::before, .switching *::after { transition: none !important; }
@@ -787,14 +785,6 @@ img { max-width: 100%; }
 
 .dock-btn-comments:hover {
   background: var(--dock-accent-hover);
-}
-
-.dock-icon {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 17px;
-  height: 17px;
 }
 
 .sidebar-comments-icon {

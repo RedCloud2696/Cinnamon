@@ -388,7 +388,6 @@
     cur.id = 'noteTitle'
     cur.textContent = currentName
     breadcrumbs.appendChild(cur)
-    breadcrumbs.insertAdjacentHTML('beforeend', '<svg class="tail-star" aria-hidden="true"><use href="#spark"/></svg>')
   }
 
   // 首页由 Vercount 脚本统计，站内打开笔记时另报一次 PV。
@@ -685,7 +684,7 @@
       const roll = document.createElement('span')
       roll.innerHTML = i < COUNT
         ? `<img src="${ICON}" alt="">`
-        : '<svg class="rain-star" aria-hidden="true"><use href="#spark"/></svg>'
+        : '<svg class="rain-star" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0 C13.4 9.6 14.4 10.6 24 12 C14.4 13.4 13.4 14.4 12 24 C10.6 14.4 9.6 13.4 0 12 C9.6 10.6 10.6 9.6 12 0Z"/></svg>'
       const size = 18 + Math.random() * 24
       const left = Math.random() * 100
       const delay = Math.random() * 1.5
