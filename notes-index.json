@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T08:32:47.708Z",
+  "updated": "2026-12-28T07:24:10.859Z",
   "tree": [
     {
       "name": "概率论与数理统计",
@@ -47,6 +47,22 @@
           "type": "note",
           "path": "概率论与数理统计",
           "pdf": "notes/概率论与数理统计/统计量与抽样分布_1222.pdf",
+          "one": null,
+          "pptx": null,
+          "sldprt": null
+        }
+      ]
+    },
+    {
+      "name": "工程材料",
+      "type": "folder",
+      "path": "工程材料",
+      "children": [
+        {
+          "name": "工程材料",
+          "type": "note",
+          "path": "工程材料",
+          "pdf": "notes/工程材料/工程材料.pdf",
           "one": null,
           "pptx": null,
           "sldprt": null
