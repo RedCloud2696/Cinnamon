@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T10:03:38.350Z",
+  "updated": "2026-12-29T10:07:33.827Z",
   "tree": [
     {
       "name": "概率论与数理统计",
@@ -645,10 +645,10 @@
       "path": "设计与制造Ι",
       "children": [
         {
-          "name": "设计与制造Ι-半开卷资料",
+          "name": "半开卷资料",
           "type": "note",
           "path": "设计与制造Ι",
-          "pdf": "notes/设计与制造Ι/设计与制造Ι-半开卷资料.pdf",
+          "pdf": "notes/设计与制造Ι/半开卷资料.pdf",
           "one": null,
           "pptx": null,
           "sldprt": null
