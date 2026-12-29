@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T10:07:33.827Z",
+  "updated": "2026-12-29T11:38:32.615Z",
   "tree": [
     {
       "name": "概率论与数理统计",
@@ -59,10 +59,10 @@
       "path": "工程材料",
       "children": [
         {
-          "name": "工程材料",
+          "name": "复习大纲",
           "type": "note",
           "path": "工程材料",
-          "pdf": "notes/工程材料/工程材料.pdf",
+          "pdf": "notes/工程材料/复习大纲.pdf",
           "one": null,
           "pptx": null,
           "sldprt": null
