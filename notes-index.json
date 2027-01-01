@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T11:38:32.615Z",
+  "updated": "2027-01-01T09:27:22.456Z",
   "tree": [
     {
       "name": "概率论与数理统计",
@@ -7,46 +7,64 @@
       "path": "概率论与数理统计",
       "children": [
         {
-          "name": "大数定律与中心极限定理_1222",
+          "name": "概率论基础与随机变量",
           "type": "note",
           "path": "概率论与数理统计",
-          "pdf": "notes/概率论与数理统计/大数定律与中心极限定理_1222.pdf",
+          "pdf": "notes/概率论与数理统计/概率论基础与随机变量.pdf",
           "one": null,
           "pptx": null,
           "sldprt": null
         },
         {
-          "name": "多维随机变量及其分布_1222",
+          "name": "多维随机变量及其分布",
           "type": "note",
           "path": "概率论与数理统计",
-          "pdf": "notes/概率论与数理统计/多维随机变量及其分布_1222.pdf",
+          "pdf": "notes/概率论与数理统计/多维随机变量及其分布.pdf",
           "one": null,
           "pptx": null,
           "sldprt": null
         },
         {
-          "name": "概率论基础与随机变量_1222",
+          "name": "随机变量的数字特征",
           "type": "note",
           "path": "概率论与数理统计",
-          "pdf": "notes/概率论与数理统计/概率论基础与随机变量_1222.pdf",
+          "pdf": "notes/概率论与数理统计/随机变量的数字特征.pdf",
           "one": null,
           "pptx": null,
           "sldprt": null
         },
         {
-          "name": "随机变量的数字特征_1222",
+          "name": "大数定律与中心极限定理",
           "type": "note",
           "path": "概率论与数理统计",
-          "pdf": "notes/概率论与数理统计/随机变量的数字特征_1222.pdf",
+          "pdf": "notes/概率论与数理统计/大数定律与中心极限定理.pdf",
           "one": null,
           "pptx": null,
           "sldprt": null
         },
         {
-          "name": "统计量与抽样分布_1222",
+          "name": "统计量与抽样分布",
           "type": "note",
           "path": "概率论与数理统计",
-          "pdf": "notes/概率论与数理统计/统计量与抽样分布_1222.pdf",
+          "pdf": "notes/概率论与数理统计/统计量与抽样分布.pdf",
+          "one": null,
+          "pptx": null,
+          "sldprt": null
+        },
+        {
+          "name": "参数估计",
+          "type": "note",
+          "path": "概率论与数理统计",
+          "pdf": "notes/概率论与数理统计/参数估计.pdf",
+          "one": null,
+          "pptx": null,
+          "sldprt": null
+        },
+        {
+          "name": "假设检验",
+          "type": "note",
+          "path": "概率论与数理统计",
+          "pdf": "notes/概率论与数理统计/假设检验.pdf",
           "one": null,
           "pptx": null,
           "sldprt": null
