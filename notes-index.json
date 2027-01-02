@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T09:27:22.456Z",
+  "updated": "2027-01-02T09:13:41.206Z",
   "tree": [
     {
       "name": "概率论与数理统计",
@@ -409,6 +409,15 @@
           "type": "note",
           "path": "理论力学(甲)",
           "pdf": "notes/理论力学(甲)/达朗贝尔原理.pdf",
+          "one": null,
+          "pptx": null,
+          "sldprt": null
+        },
+        {
+          "name": "虚位移",
+          "type": "note",
+          "path": "理论力学(甲)",
+          "pdf": "notes/理论力学(甲)/虚位移.pdf",
           "one": null,
           "pptx": null,
           "sldprt": null
